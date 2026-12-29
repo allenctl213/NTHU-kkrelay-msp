@@ -1,7 +1,5 @@
 # 橋牌簡寫與記法
 
-依原圖順序排列：第一張左欄、右欄，再接第二張左欄、右欄。英文簡寫保留原圖的大小寫與斜線。
-
 | 簡寫或記法 | 意義 |
 |---|---|
 | `(5431)` | Any hand with that distribution (suits unknown) |
@@ -97,3 +95,4 @@
 | `WK` | Weak |
 
 來源：橋牌聚落（Bridge Cluster）簡寫表。
+https://www.facebook.com/photo/?fbid=109665188085319&set=pcb.109688108083027
