@@ -36,7 +36,7 @@
 | `HCP` | High Card Points |
 | `INV` | Invitational |
 | `INQ` | Inquiry |
-| 'JS' | Jump Shift |
+| `JS` | Jump Shift |
 | `KCB` | Keycard Blackwood |
 | `L/D` | Lead-directing |
 | `LEB` | Lebensohl |
