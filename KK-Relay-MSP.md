@@ -81,6 +81,8 @@ CTRL：A = 2，K = 1。SP（Super-Positive）= 13+HCP w/ 4CTRL，或 5+CTRL。�
   - **問叫人可以用 weak relay 卻沒用** = 15+HCP w/ 4CTRL, or 5+CTRL
   - **問叫人可以用 very weak relay 卻沒用** = 5+CTRL
 - **DCB** = CTRL ASK 答完後的下一階, 由最長的花色開始找 A/K, 同長先找較高的花色
+  - **有** = A/K 只有其中一張
+  - **沒有** = A/K 都沒有, or 兩張都有
   - **第 1 階** = 第一門沒有
   - **第 2 階** = 第一門有, 第二門沒有, 依此類推
   - A/K 報完才找 Q, 不找單張和缺門
